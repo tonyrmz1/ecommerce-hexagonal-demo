@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Maven
+target/
+
+# Java
+*.class
+out/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
